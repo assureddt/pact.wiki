@@ -1,0 +1,23 @@
+#### [Pact.Cache](./Index.md 'Index')
+### [Pact.Cache](./Pact-Cache.md 'Pact.Cache').[IDistributedCacheService](./IDistributedCacheService.md 'Pact.Cache.IDistributedCacheService')
+## IDistributedCacheService.Set(string, string, Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions) Method
+Store a string value against the specified key  
+```csharp
+string Set(string key, string value, Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions options);
+```
+#### Parameters
+<a name='Pact-Cache-IDistributedCacheService-Set(string-string-Microsoft-Extensions-Caching-Distributed-DistributedCacheEntryOptions)-key'></a>
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+  
+<a name='Pact-Cache-IDistributedCacheService-Set(string-string-Microsoft-Extensions-Caching-Distributed-DistributedCacheEntryOptions)-value'></a>
+`value` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+  
+<a name='Pact-Cache-IDistributedCacheService-Set(string-string-Microsoft-Extensions-Caching-Distributed-DistributedCacheEntryOptions)-options'></a>
+`options` [Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions 'Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions')  
+  
+  
+#### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  

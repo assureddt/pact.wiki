@@ -1,0 +1,10 @@
+#### [Pact.Core](./Index.md 'Index')
+### [Pact.Core.Extensions](./Pact-Core-Extensions.md 'Pact.Core.Extensions')
+## HttpContextExtensions Class
+```csharp
+public static class HttpContextExtensions
+```
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; HttpContextExtensions  
+### Methods
+- [IsLocal(Microsoft.AspNetCore.Http.HttpContext)](./HttpContextExtensions-IsLocal(thisHttpContext).md 'Pact.Core.Extensions.HttpContextExtensions.IsLocal(Microsoft.AspNetCore.Http.HttpContext)')
+- [IsSafe(Microsoft.AspNetCore.Http.HttpContext, string[])](./HttpContextExtensions-IsSafe(thisHttpContext-string--).md 'Pact.Core.Extensions.HttpContextExtensions.IsSafe(Microsoft.AspNetCore.Http.HttpContext, string[])')

@@ -1,0 +1,17 @@
+#### [Pact.Core](./Index.md 'Index')
+## Pact.Core.Extensions Namespace
+### Classes
+- [CollectionExtensions](./CollectionExtensions.md 'Pact.Core.Extensions.CollectionExtensions')
+- [ColorExtensions](./ColorExtensions.md 'Pact.Core.Extensions.ColorExtensions')
+- [ComparableExtensions](./ComparableExtensions.md 'Pact.Core.Extensions.ComparableExtensions')
+- [DateExtensions](./DateExtensions.md 'Pact.Core.Extensions.DateExtensions')
+- [EnumExtensions](./EnumExtensions.md 'Pact.Core.Extensions.EnumExtensions')
+- [GenericExtensions](./GenericExtensions.md 'Pact.Core.Extensions.GenericExtensions')
+- [HostBuilderExtensions](./HostBuilderExtensions.md 'Pact.Core.Extensions.HostBuilderExtensions')
+- [HttpClientExtensions](./HttpClientExtensions.md 'Pact.Core.Extensions.HttpClientExtensions')
+- [HttpContentExtensions](./HttpContentExtensions.md 'Pact.Core.Extensions.HttpContentExtensions')
+- [HttpContextExtensions](./HttpContextExtensions.md 'Pact.Core.Extensions.HttpContextExtensions')
+- [HttpRequestExtensions](./HttpRequestExtensions.md 'Pact.Core.Extensions.HttpRequestExtensions')
+- [MemberInfoExtensions](./MemberInfoExtensions.md 'Pact.Core.Extensions.MemberInfoExtensions')
+- [ObjectExtensions](./ObjectExtensions.md 'Pact.Core.Extensions.ObjectExtensions')
+- [StringExtensions](./StringExtensions.md 'Pact.Core.Extensions.StringExtensions')
