@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[HostBuilderExtensions](Pact-Core-Extensions-HostBuilderExtensions 'Pact.Core.Extensions.HostBuilderExtensions')
 ## HostBuilderExtensions.ConfigureSharedSettings(Microsoft.Extensions.Hosting.IHostBuilder, string[]) Method
 Adds "sharedsettings(.*).json" as the initial source of settings (intended to be a single origin in the project to reduce need for common settings in appsettings.json)  

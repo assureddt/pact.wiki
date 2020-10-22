@@ -1,3 +1,4 @@
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[IDistributedCacheService](Pact-Cache-IDistributedCacheService 'Pact.Cache.IDistributedCacheService')
 ## IDistributedCacheService.Set(string, System.Func&lt;Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions,string&gt;) Method
 Store a string value against the specified key  

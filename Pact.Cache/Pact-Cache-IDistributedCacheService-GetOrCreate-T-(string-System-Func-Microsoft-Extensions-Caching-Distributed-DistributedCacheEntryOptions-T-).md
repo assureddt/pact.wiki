@@ -1,3 +1,4 @@
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[IDistributedCacheService](Pact-Cache-IDistributedCacheService 'Pact.Cache.IDistributedCacheService')
 ## IDistributedCacheService.GetOrCreate&lt;T&gt;(string, System.Func&lt;Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions,T&gt;) Method
 Retrieves or creates an object in json format against the specified key  

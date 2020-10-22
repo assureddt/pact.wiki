@@ -1,3 +1,4 @@
+#### [Pact.MessageBus](Pact-MessageBus-Index 'Pact.MessageBus-Index')
 ### [Pact.MessageBus](Pact-MessageBus 'Pact.MessageBus')
 ## MessageBusRPCListener&lt;T1,T2&gt; Class
 ```csharp

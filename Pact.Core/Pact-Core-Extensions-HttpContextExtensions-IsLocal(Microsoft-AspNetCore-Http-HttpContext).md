@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[HttpContextExtensions](Pact-Core-Extensions-HttpContextExtensions 'Pact.Core.Extensions.HttpContextExtensions')
 ## HttpContextExtensions.IsLocal(Microsoft.AspNetCore.Http.HttpContext) Method
 Compares remote and local endpoints of the connection to determine locality  

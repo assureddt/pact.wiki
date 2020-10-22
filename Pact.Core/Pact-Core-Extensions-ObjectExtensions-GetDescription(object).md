@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[ObjectExtensions](Pact-Core-Extensions-ObjectExtensions 'Pact.Core.Extensions.ObjectExtensions')
 ## ObjectExtensions.GetDescription(object) Method
 Gets Description attribute metadata for an object, falling back to some alternatives if absent  

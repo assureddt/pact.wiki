@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[StringExtensions](Pact-Core-Extensions-StringExtensions 'Pact.Core.Extensions.StringExtensions')
 ## StringExtensions.MakeSafeFilename(string, char) Method
 Replaces invalid filename characters in a string  

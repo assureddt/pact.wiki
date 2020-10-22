@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[HttpClientExtensions](Pact-Core-Extensions-HttpClientExtensions 'Pact.Core.Extensions.HttpClientExtensions')
 ## HttpClientExtensions.PutAsJsonAsync&lt;T&gt;(System.Net.Http.HttpClient, string, T) Method
 Basic PUT object to url as Json  

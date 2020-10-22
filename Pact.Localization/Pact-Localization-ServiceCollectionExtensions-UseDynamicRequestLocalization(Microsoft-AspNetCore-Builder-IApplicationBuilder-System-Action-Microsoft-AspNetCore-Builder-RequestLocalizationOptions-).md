@@ -1,3 +1,4 @@
+#### [Pact.Localization](Pact-Localization-Index 'Pact.Localization-Index')
 ### [Pact.Localization](Pact-Localization 'Pact.Localization').[ServiceCollectionExtensions](Pact-Localization-ServiceCollectionExtensions 'Pact.Localization.ServiceCollectionExtensions')
 ## ServiceCollectionExtensions.UseDynamicRequestLocalization(Microsoft.AspNetCore.Builder.IApplicationBuilder, System.Action&lt;Microsoft.AspNetCore.Builder.RequestLocalizationOptions&gt;) Method
 Adds the [DynamicLocalizationMiddleware](Pact-Localization-DynamicLocalizationMiddleware 'Pact.Localization.DynamicLocalizationMiddleware') to automatically set culture information for  

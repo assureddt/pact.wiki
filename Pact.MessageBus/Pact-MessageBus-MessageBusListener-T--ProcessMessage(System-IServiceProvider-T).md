@@ -1,3 +1,4 @@
+#### [Pact.MessageBus](Pact-MessageBus-Index 'Pact.MessageBus-Index')
 ### [Pact.MessageBus](Pact-MessageBus 'Pact.MessageBus').[MessageBusListener&lt;T&gt;](Pact-MessageBus-MessageBusListener-T- 'Pact.MessageBus.MessageBusListener&lt;T&gt;')
 ## MessageBusListener&lt;T&gt;.ProcessMessage(System.IServiceProvider, T) Method
 Message processing handler (non-RPC)  

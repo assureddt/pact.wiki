@@ -1,3 +1,4 @@
+#### [Pact.MessageBus](Pact-MessageBus-Index 'Pact.MessageBus-Index')
 ### [Pact.MessageBus](Pact-MessageBus 'Pact.MessageBus').[ServiceCollectionExtensions](Pact-MessageBus-ServiceCollectionExtensions 'Pact.MessageBus.ServiceCollectionExtensions')
 ## ServiceCollectionExtensions.AddMessageBusClient(Microsoft.Extensions.DependencyInjection.IServiceCollection) Method
 Sets up message bus service with required dependencies  

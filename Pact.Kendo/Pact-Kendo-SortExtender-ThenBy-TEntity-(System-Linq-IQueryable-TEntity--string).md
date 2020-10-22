@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[SortExtender](Pact-Kendo-SortExtender 'Pact.Kendo.SortExtender')
 ## SortExtender.ThenBy&lt;TEntity&gt;(System.Linq.IQueryable&lt;TEntity&gt;, string) Method
 Allow to add another sorting on a query with a string representation of the field to sort by.  

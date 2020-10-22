@@ -1,3 +1,4 @@
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[StringExtensions](Pact-Web-Extensions-StringExtensions 'Pact.Web.Extensions.StringExtensions')
 ## StringExtensions.ForJs(Microsoft.AspNetCore.Mvc.Rendering.IHtmlHelper, Microsoft.AspNetCore.Html.HtmlString) Method
 Wraps a string with double-quotes whilst escaping the internal quotes for passing into javascript  

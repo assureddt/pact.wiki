@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[HttpContentExtensions](Pact-Core-Extensions-HttpContentExtensions 'Pact.Core.Extensions.HttpContentExtensions')
 ## HttpContentExtensions.ReadAsJsonAsync&lt;T&gt;(System.Net.Http.HttpContent) Method
 Read HTTP Content as Json object  

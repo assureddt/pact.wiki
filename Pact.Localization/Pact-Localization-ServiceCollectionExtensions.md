@@ -1,3 +1,4 @@
+#### [Pact.Localization](Pact-Localization-Index 'Pact.Localization-Index')
 ### [Pact.Localization](Pact-Localization 'Pact.Localization')
 ## ServiceCollectionExtensions Class
 ```csharp

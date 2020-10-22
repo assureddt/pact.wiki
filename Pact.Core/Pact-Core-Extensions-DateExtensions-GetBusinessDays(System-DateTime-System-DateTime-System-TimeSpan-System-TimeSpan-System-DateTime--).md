@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[DateExtensions](Pact-Core-Extensions-DateExtensions 'Pact.Core.Extensions.DateExtensions')
 ## DateExtensions.GetBusinessDays(System.DateTime, System.DateTime, System.TimeSpan, System.TimeSpan, System.DateTime[]) Method
 Returns the precise number of working days between 2 date-times (assuming Monday-Friday working week), factoring in actual working hours  

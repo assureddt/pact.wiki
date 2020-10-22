@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[DateExtensions](Pact-Core-Extensions-DateExtensions 'Pact.Core.Extensions.DateExtensions')
 ## DateExtensions.Latest(System.DateTime[]) Method
 Returns the latest of 2 dates  

@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[HttpContextExtensions](Pact-Core-Extensions-HttpContextExtensions 'Pact.Core.Extensions.HttpContextExtensions')
 ## HttpContextExtensions.IsSafe(Microsoft.AspNetCore.Http.HttpContext, string[]) Method
 Compares the remote IP of the context to a provided set of "Safe" IPs  

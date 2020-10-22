@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[EnumerableExtensions](Pact-Kendo-EnumerableExtensions 'Pact.Kendo.EnumerableExtensions')
 ## EnumerableExtensions.OrderBy&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;, string) Method
 Extends method which allow to sort by string field name.  

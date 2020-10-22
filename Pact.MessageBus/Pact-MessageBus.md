@@ -1,3 +1,4 @@
+#### [Pact.MessageBus](Pact-MessageBus-Index 'Pact.MessageBus-Index')
 ## Pact.MessageBus Namespace
 ### Classes
 - [MessageBusListener&lt;T&gt;](Pact-MessageBus-MessageBusListener-T- 'Pact.MessageBus.MessageBusListener&lt;T&gt;')

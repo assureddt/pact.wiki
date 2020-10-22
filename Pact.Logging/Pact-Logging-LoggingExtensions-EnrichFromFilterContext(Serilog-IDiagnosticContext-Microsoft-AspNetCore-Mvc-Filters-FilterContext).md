@@ -1,3 +1,4 @@
+#### [Pact.Logging](Pact-Logging-Index 'Pact.Logging-Index')
 ### [Pact.Logging](Pact-Logging 'Pact.Logging').[LoggingExtensions](Pact-Logging-LoggingExtensions 'Pact.Logging.LoggingExtensions')
 ## LoggingExtensions.EnrichFromFilterContext(Serilog.IDiagnosticContext, Microsoft.AspNetCore.Mvc.Filters.FilterContext) Method
 FilterContext log enrichments used on action filters etc.  

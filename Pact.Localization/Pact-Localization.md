@@ -1,3 +1,4 @@
+#### [Pact.Localization](Pact-Localization-Index 'Pact.Localization-Index')
 ## Pact.Localization Namespace
 ### Classes
 - [DynamicLocalizationMiddleware](Pact-Localization-DynamicLocalizationMiddleware 'Pact.Localization.DynamicLocalizationMiddleware')

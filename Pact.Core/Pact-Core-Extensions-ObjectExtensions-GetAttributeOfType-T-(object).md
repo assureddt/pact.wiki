@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[ObjectExtensions](Pact-Core-Extensions-ObjectExtensions 'Pact.Core.Extensions.ObjectExtensions')
 ## ObjectExtensions.GetAttributeOfType&lt;T&gt;(object) Method
 Gets an attribute on an object  

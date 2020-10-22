@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[CollectionExtensions](Pact-Core-Extensions-CollectionExtensions 'Pact.Core.Extensions.CollectionExtensions')
 ## CollectionExtensions.PropertyCsv&lt;T&gt;(System.Collections.Generic.ICollection&lt;T&gt;, System.Func&lt;T,string&gt;, string) Method
 Abbreviation for a quick CSV from a specified property in a collection  

@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[EnumExtensions](Pact-Core-Extensions-EnumExtensions 'Pact.Core.Extensions.EnumExtensions')
 ## EnumExtensions.GetWithOrder&lt;TEnum&gt;(System.Type) Method
 Returns all the values in an enum as a collection, respecting the order attribute  

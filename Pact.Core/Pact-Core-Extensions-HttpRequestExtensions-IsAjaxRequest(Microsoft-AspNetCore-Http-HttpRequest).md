@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[HttpRequestExtensions](Pact-Core-Extensions-HttpRequestExtensions 'Pact.Core.Extensions.HttpRequestExtensions')
 ## HttpRequestExtensions.IsAjaxRequest(Microsoft.AspNetCore.Http.HttpRequest) Method
 Determines whether the specified HTTP request is an AJAX request.  

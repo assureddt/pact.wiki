@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[CollectionExtensions](Pact-Core-Extensions-CollectionExtensions 'Pact.Core.Extensions.CollectionExtensions')
 ## CollectionExtensions.OrderByIndex&lt;T,T2&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;, System.Func&lt;T,T2&gt;, T2[]) Method
 Order a collection to follow the index order defined in another collection  

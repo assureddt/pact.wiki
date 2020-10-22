@@ -1,3 +1,4 @@
+#### [Pact.MessageBus](Pact-MessageBus-Index 'Pact.MessageBus-Index')
 ### [Pact.MessageBus](Pact-MessageBus 'Pact.MessageBus').[IMessageBusListener](Pact-MessageBus-IMessageBusListener 'Pact.MessageBus.IMessageBusListener')
 ## IMessageBusListener.Setup(Pact.MessageBus.IMessageBusClient) Method
 Set up the message bus listener  

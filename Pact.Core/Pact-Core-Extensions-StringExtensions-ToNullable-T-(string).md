@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[StringExtensions](Pact-Core-Extensions-StringExtensions 'Pact.Core.Extensions.StringExtensions')
 ## StringExtensions.ToNullable&lt;T&gt;(string) Method
 Converts a string to a nullable type.  If the conversion wasn't possible, returns null  

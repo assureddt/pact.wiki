@@ -1,3 +1,4 @@
+#### [Pact.Localization](Pact-Localization-Index 'Pact.Localization-Index')
 ### [Pact.Localization](Pact-Localization 'Pact.Localization')
 ## DynamicLocalizationMiddleware Class
 Enables automatic setting of the culture for [Microsoft.AspNetCore.Http.HttpRequest](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.AspNetCore.Http.HttpRequest 'Microsoft.AspNetCore.Http.HttpRequest')s based on information  

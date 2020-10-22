@@ -1,3 +1,4 @@
+#### [Pact.Email](Pact-Email-Index 'Pact.Email-Index')
 ## Pact.Email Namespace
 ### Classes
 - [EmailSender](Pact-Email-EmailSender 'Pact.Email.EmailSender')

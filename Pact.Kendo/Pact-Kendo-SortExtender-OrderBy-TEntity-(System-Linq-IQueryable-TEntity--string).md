@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[SortExtender](Pact-Kendo-SortExtender 'Pact.Kendo.SortExtender')
 ## SortExtender.OrderBy&lt;TEntity&gt;(System.Linq.IQueryable&lt;TEntity&gt;, string) Method
 Extends method which allow to sort by string field name.  

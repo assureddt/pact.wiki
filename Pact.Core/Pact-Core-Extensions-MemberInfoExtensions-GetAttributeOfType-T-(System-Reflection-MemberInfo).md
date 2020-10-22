@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[MemberInfoExtensions](Pact-Core-Extensions-MemberInfoExtensions 'Pact.Core.Extensions.MemberInfoExtensions')
 ## MemberInfoExtensions.GetAttributeOfType&lt;T&gt;(System.Reflection.MemberInfo) Method
 Gets an attribute from member info  

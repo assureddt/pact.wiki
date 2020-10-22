@@ -1,3 +1,4 @@
+#### [Pact.Email](Pact-Email-Index 'Pact.Email-Index')
 ### [Pact.Email](Pact-Email 'Pact.Email')
 ## EmailSender Class
 ```csharp

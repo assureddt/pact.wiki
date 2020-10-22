@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[QueryableExtensions](Pact-Kendo-QueryableExtensions 'Pact.Kendo.QueryableExtensions')
 ## QueryableExtensions.KendoResultAsync&lt;T&gt;(System.Linq.IQueryable&lt;T&gt;, Pact.Kendo.KendoDataRequest) Method
   

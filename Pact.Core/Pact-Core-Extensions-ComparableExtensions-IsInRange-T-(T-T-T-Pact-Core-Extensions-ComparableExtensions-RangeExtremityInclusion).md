@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[ComparableExtensions](Pact-Core-Extensions-ComparableExtensions 'Pact.Core.Extensions.ComparableExtensions')
 ## ComparableExtensions.IsInRange&lt;T&gt;(T, T, T, Pact.Core.Extensions.ComparableExtensions.RangeExtremityInclusion) Method
 Determines if a value falls in a defined range based on inclusivity criteria  

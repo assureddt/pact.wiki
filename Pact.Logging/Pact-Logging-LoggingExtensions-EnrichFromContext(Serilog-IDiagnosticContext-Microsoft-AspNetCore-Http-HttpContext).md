@@ -1,3 +1,4 @@
+#### [Pact.Logging](Pact-Logging-Index 'Pact.Logging-Index')
 ### [Pact.Logging](Pact-Logging 'Pact.Logging').[LoggingExtensions](Pact-Logging-LoggingExtensions 'Pact.Logging.LoggingExtensions')
 ## LoggingExtensions.EnrichFromContext(Serilog.IDiagnosticContext, Microsoft.AspNetCore.Http.HttpContext) Method
 HttpContext log enrichments used in most cases  

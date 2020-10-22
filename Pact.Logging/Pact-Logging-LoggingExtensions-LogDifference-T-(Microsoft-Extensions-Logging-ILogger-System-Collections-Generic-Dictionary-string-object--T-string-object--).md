@@ -1,3 +1,4 @@
+#### [Pact.Logging](Pact-Logging-Index 'Pact.Logging-Index')
 ### [Pact.Logging](Pact-Logging 'Pact.Logging').[LoggingExtensions](Pact-Logging-LoggingExtensions 'Pact.Logging.LoggingExtensions')
 ## LoggingExtensions.LogDifference&lt;T&gt;(Microsoft.Extensions.Logging.ILogger, System.Collections.Generic.Dictionary&lt;string,object&gt;, T, string, object[]) Method
 Logs all properties on the objects and, where differences exist, denotes the original value with a prefixed key  

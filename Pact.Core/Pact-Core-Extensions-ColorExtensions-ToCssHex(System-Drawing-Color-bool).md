@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[ColorExtensions](Pact-Core-Extensions-ColorExtensions 'Pact.Core.Extensions.ColorExtensions')
 ## ColorExtensions.ToCssHex(System.Drawing.Color, bool) Method
 Formats the color as a hash-prefixed hex value (for CSS)  

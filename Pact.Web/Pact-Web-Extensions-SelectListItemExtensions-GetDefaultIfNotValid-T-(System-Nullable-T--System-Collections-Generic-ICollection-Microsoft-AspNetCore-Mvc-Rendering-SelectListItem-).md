@@ -1,3 +1,4 @@
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[SelectListItemExtensions](Pact-Web-Extensions-SelectListItemExtensions 'Pact.Web.Extensions.SelectListItemExtensions')
 ## SelectListItemExtensions.GetDefaultIfNotValid&lt;T&gt;(System.Nullable&lt;T&gt;, System.Collections.Generic.ICollection&lt;Microsoft.AspNetCore.Mvc.Rendering.SelectListItem&gt;) Method
 Returns the first option value if the one passed is not present in the collection  

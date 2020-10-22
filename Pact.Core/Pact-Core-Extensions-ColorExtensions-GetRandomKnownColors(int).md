@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[ColorExtensions](Pact-Core-Extensions-ColorExtensions 'Pact.Core.Extensions.ColorExtensions')
 ## ColorExtensions.GetRandomKnownColors(int) Method
 Gets a specific number of distinct random known colors  

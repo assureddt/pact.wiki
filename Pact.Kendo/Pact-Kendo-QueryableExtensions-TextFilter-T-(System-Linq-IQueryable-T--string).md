@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[QueryableExtensions](Pact-Kendo-QueryableExtensions 'Pact.Kendo.QueryableExtensions')
 ## QueryableExtensions.TextFilter&lt;T&gt;(System.Linq.IQueryable&lt;T&gt;, string) Method
 Checks if any of the string properties on the object contain the search term  

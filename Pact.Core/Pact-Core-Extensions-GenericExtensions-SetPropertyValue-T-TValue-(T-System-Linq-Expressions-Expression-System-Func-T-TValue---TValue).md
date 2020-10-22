@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[GenericExtensions](Pact-Core-Extensions-GenericExtensions 'Pact.Core.Extensions.GenericExtensions')
 ## GenericExtensions.SetPropertyValue&lt;T,TValue&gt;(T, System.Linq.Expressions.Expression&lt;System.Func&lt;T,TValue&gt;&gt;, TValue) Method
 Set a property value via an expression (involves reflection)  

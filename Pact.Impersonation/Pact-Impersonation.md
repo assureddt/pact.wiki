@@ -1,3 +1,4 @@
+#### [Pact.Impersonation](Pact-Impersonation-Index 'Pact.Impersonation-Index')
 ## Pact.Impersonation Namespace
 ### Classes
 - [WindowsImpersonator](Pact-Impersonation-WindowsImpersonator 'Pact.Impersonation.WindowsImpersonator')

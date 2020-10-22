@@ -1,3 +1,4 @@
+#### [Pact.MessageBus](Pact-MessageBus-Index 'Pact.MessageBus-Index')
 ### [Pact.MessageBus](Pact-MessageBus 'Pact.MessageBus')
 ## ServiceCollectionExtensions Class
 ```csharp

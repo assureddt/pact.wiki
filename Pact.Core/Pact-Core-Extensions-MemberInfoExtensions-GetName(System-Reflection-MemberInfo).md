@@ -1,3 +1,4 @@
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[MemberInfoExtensions](Pact-Core-Extensions-MemberInfoExtensions 'Pact.Core.Extensions.MemberInfoExtensions')
 ## MemberInfoExtensions.GetName(System.Reflection.MemberInfo) Method
 Gets Name attribute metadata for member info, falling back to some alternatives if absent  

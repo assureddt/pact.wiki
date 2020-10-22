@@ -1,3 +1,4 @@
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ## Pact.Web.Extensions Namespace
 ### Classes
 - [HtmlHelperExtensions](Pact-Web-Extensions-HtmlHelperExtensions 'Pact.Web.Extensions.HtmlHelperExtensions')
