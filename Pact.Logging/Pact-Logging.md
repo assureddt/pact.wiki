@@ -1,4 +1,3 @@
-#### [Pact.Logging](./Index.md 'Index')
 ## Pact.Logging Namespace
 ### Classes
-- [LoggingExtensions](./LoggingExtensions.md 'Pact.Logging.LoggingExtensions')
+- [LoggingExtensions](Pact-Logging-LoggingExtensions 'Pact.Logging.LoggingExtensions')

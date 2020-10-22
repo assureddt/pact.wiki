@@ -1,6 +1,5 @@
-#### [Pact.Impersonation](./Index.md 'Index')
 ## Pact.Impersonation Namespace
 ### Classes
-- [WindowsImpersonator](./WindowsImpersonator.md 'Pact.Impersonation.WindowsImpersonator')
+- [WindowsImpersonator](Pact-Impersonation-WindowsImpersonator 'Pact.Impersonation.WindowsImpersonator')
 ### Interfaces
-- [IImpersonator](./IImpersonator.md 'Pact.Impersonation.IImpersonator')
+- [IImpersonator](Pact-Impersonation-IImpersonator 'Pact.Impersonation.IImpersonator')

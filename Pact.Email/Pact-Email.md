@@ -1,8 +1,7 @@
-#### [Pact.Email](./Index.md 'Index')
 ## Pact.Email Namespace
 ### Classes
-- [EmailSender](./EmailSender.md 'Pact.Email.EmailSender')
-- [MaildropProvider](./MaildropProvider.md 'Pact.Email.MaildropProvider')
+- [EmailSender](Pact-Email-EmailSender 'Pact.Email.EmailSender')
+- [MaildropProvider](Pact-Email-MaildropProvider 'Pact.Email.MaildropProvider')
 ### Interfaces
-- [IEmailSender](./IEmailSender.md 'Pact.Email.IEmailSender')
-- [IMaildropProvider](./IMaildropProvider.md 'Pact.Email.IMaildropProvider')
+- [IEmailSender](Pact-Email-IEmailSender 'Pact.Email.IEmailSender')
+- [IMaildropProvider](Pact-Email-IMaildropProvider 'Pact.Email.IMaildropProvider')
