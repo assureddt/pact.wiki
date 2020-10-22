@@ -1,5 +1,5 @@
 #### [Pact.Email](./Index.md 'Index')
-### [Pact.Email](./Pact-Email.md 'Pact.Email').[IEmailSender](Pact.Email/IEmailSender.md)
+### [Pact.Email](./Pact-Email.md 'Pact.Email').[IEmailSender](Pact.Email/IEmailSender)
 ## IEmailSender.SendEmailAsync(string, string, string, MimePart[]) Method
 Compile and send an email using whichever transport service has been registered (or just log if none)  
 ```csharp
