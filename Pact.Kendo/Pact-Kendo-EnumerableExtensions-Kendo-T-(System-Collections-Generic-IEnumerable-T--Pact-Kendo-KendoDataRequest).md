@@ -3,7 +3,7 @@
 ## EnumerableExtensions.Kendo&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;, Pact.Kendo.KendoDataRequest) Method
 Kendo data source support for soft delete, text filtering and sorting  
 ```csharp
-public static System.Collections.Generic.IEnumerable<T> Kendo<T>(this System.Collections.Generic.IEnumerable<T> source, Pact.Kendo.KendoDataRequest r)
+public static System.Collections.Generic.IEnumerable<T> Kendo<T>(this System.Collections.Generic.IEnumerable<T> source, Pact.Kendo.KendoDataRequest kendoDataRequest)
     where T : class;
 ```
 #### Type parameters
@@ -16,9 +16,9 @@ public static System.Collections.Generic.IEnumerable<T> Kendo<T>(this System.Col
 `source` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](#Pact-Kendo-EnumerableExtensions-Kendo-T-(System-Collections-Generic-IEnumerable-T--Pact-Kendo-KendoDataRequest)-T 'Pact.Kendo.EnumerableExtensions.Kendo&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;, Pact.Kendo.KendoDataRequest).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
   
   
-<a name='Pact-Kendo-EnumerableExtensions-Kendo-T-(System-Collections-Generic-IEnumerable-T--Pact-Kendo-KendoDataRequest)-r'></a>
-`r` [Pact.Kendo.KendoDataRequest](https://docs.microsoft.com/en-us/dotnet/api/Pact.Kendo.KendoDataRequest 'Pact.Kendo.KendoDataRequest')  
-  
+<a name='Pact-Kendo-EnumerableExtensions-Kendo-T-(System-Collections-Generic-IEnumerable-T--Pact-Kendo-KendoDataRequest)-kendoDataRequest'></a>
+`kendoDataRequest` [KendoDataRequest](Pact-Kendo-KendoDataRequest 'Pact.Kendo.KendoDataRequest')  
+filer and pagination options  
   
 #### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](#Pact-Kendo-EnumerableExtensions-Kendo-T-(System-Collections-Generic-IEnumerable-T--Pact-Kendo-KendoDataRequest)-T 'Pact.Kendo.EnumerableExtensions.Kendo&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;, Pact.Kendo.KendoDataRequest).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  

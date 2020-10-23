@@ -1,7 +1,7 @@
 #### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[EnumerableExtensions](Pact-Kendo-EnumerableExtensions 'Pact.Kendo.EnumerableExtensions')
 ## EnumerableExtensions.SoftDelete&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;) Method
-Removes soft delete item if the "SoftDelete" property is present and false  
+Removes soft delete items if the "SoftDelete" property is present and true  
 ```csharp
 public static System.Collections.Generic.IEnumerable<T> SoftDelete<T>(this System.Collections.Generic.IEnumerable<T> source)
     where T : class;

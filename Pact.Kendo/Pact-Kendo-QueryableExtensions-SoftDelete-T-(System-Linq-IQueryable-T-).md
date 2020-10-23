@@ -1,7 +1,7 @@
 #### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[QueryableExtensions](Pact-Kendo-QueryableExtensions 'Pact.Kendo.QueryableExtensions')
 ## QueryableExtensions.SoftDelete&lt;T&gt;(System.Linq.IQueryable&lt;T&gt;) Method
-Removes soft delete item if the "SoftDelete" property is present and false  
+Removes soft delete items if the "SoftDelete" property is present and true  
 ```csharp
 public static System.Linq.IQueryable<T> SoftDelete<T>(this System.Linq.IQueryable<T> source)
     where T : class;

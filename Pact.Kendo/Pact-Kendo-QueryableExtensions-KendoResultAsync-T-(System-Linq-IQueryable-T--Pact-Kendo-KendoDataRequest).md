@@ -1,9 +1,9 @@
 #### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[QueryableExtensions](Pact-Kendo-QueryableExtensions 'Pact.Kendo.QueryableExtensions')
 ## QueryableExtensions.KendoResultAsync&lt;T&gt;(System.Linq.IQueryable&lt;T&gt;, Pact.Kendo.KendoDataRequest) Method
-  
+Kendo data source support for soft delete, text filtering and sorting  
 ```csharp
-public static System.Threading.Tasks.Task<Microsoft.AspNetCore.Mvc.JsonResult> KendoResultAsync<T>(this System.Linq.IQueryable<T> source, Pact.Kendo.KendoDataRequest r)
+public static System.Threading.Tasks.Task<Microsoft.AspNetCore.Mvc.JsonResult> KendoResultAsync<T>(this System.Linq.IQueryable<T> source, Pact.Kendo.KendoDataRequest kendoDataRequest)
     where T : class;
 ```
 #### Type parameters
@@ -16,8 +16,8 @@ public static System.Threading.Tasks.Task<Microsoft.AspNetCore.Mvc.JsonResult> K
 `source` [System.Linq.IQueryable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Linq.IQueryable-1 'System.Linq.IQueryable`1')[T](#Pact-Kendo-QueryableExtensions-KendoResultAsync-T-(System-Linq-IQueryable-T--Pact-Kendo-KendoDataRequest)-T 'Pact.Kendo.QueryableExtensions.KendoResultAsync&lt;T&gt;(System.Linq.IQueryable&lt;T&gt;, Pact.Kendo.KendoDataRequest).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Linq.IQueryable-1 'System.Linq.IQueryable`1')  
   
   
-<a name='Pact-Kendo-QueryableExtensions-KendoResultAsync-T-(System-Linq-IQueryable-T--Pact-Kendo-KendoDataRequest)-r'></a>
-`r` [Pact.Kendo.KendoDataRequest](https://docs.microsoft.com/en-us/dotnet/api/Pact.Kendo.KendoDataRequest 'Pact.Kendo.KendoDataRequest')  
+<a name='Pact-Kendo-QueryableExtensions-KendoResultAsync-T-(System-Linq-IQueryable-T--Pact-Kendo-KendoDataRequest)-kendoDataRequest'></a>
+`kendoDataRequest` [KendoDataRequest](Pact-Kendo-KendoDataRequest 'Pact.Kendo.KendoDataRequest')  
   
   
 #### Returns
