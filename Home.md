@@ -14,7 +14,7 @@ A link to each index is also added manually below:
 * [Pact.Kendo](Pact-Kendo-Index)
 * [Pact.Localization](Pact-Localization-Index)
 * [Pact.Logging](Pact-Logging-Index)
-* [Pact.MessageBus](Pact-MessageBus-Index)
+* [Pact.RabbitMQ](Pact-RabbitMQ-Index)
 * [Pact.Sms](Pact-Sms-Index)
 * [Pact.TagHelpers](Pact-TagHelpers-Index)
 * [Pact.Web](Pact-Web-Index)
