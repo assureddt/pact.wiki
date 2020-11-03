@@ -7,7 +7,6 @@
 - [DateExtensions](Pact-Core-Extensions-DateExtensions 'Pact.Core.Extensions.DateExtensions')
 - [EnumExtensions](Pact-Core-Extensions-EnumExtensions 'Pact.Core.Extensions.EnumExtensions')
 - [GenericExtensions](Pact-Core-Extensions-GenericExtensions 'Pact.Core.Extensions.GenericExtensions')
-- [HostBuilderExtensions](Pact-Core-Extensions-HostBuilderExtensions 'Pact.Core.Extensions.HostBuilderExtensions')
 - [HttpClientExtensions](Pact-Core-Extensions-HttpClientExtensions 'Pact.Core.Extensions.HttpClientExtensions')
 - [HttpContentExtensions](Pact-Core-Extensions-HttpContentExtensions 'Pact.Core.Extensions.HttpContentExtensions')
 - [HttpContextExtensions](Pact-Core-Extensions-HttpContextExtensions 'Pact.Core.Extensions.HttpContextExtensions')

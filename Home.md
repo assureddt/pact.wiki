@@ -18,3 +18,4 @@ A link to each index is also added manually below:
 * [Pact.Sms](Pact-Sms-Index)
 * [Pact.TagHelpers](Pact-TagHelpers-Index)
 * [Pact.Web](Pact-Web-Index)
+* [Pact.Web.ErrorHandling](Pact-Web-ErrorHandling-Index)
