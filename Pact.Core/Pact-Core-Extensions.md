@@ -4,6 +4,7 @@
 - [CollectionExtensions](Pact-Core-Extensions-CollectionExtensions 'Pact.Core.Extensions.CollectionExtensions')
 - [ColorExtensions](Pact-Core-Extensions-ColorExtensions 'Pact.Core.Extensions.ColorExtensions')
 - [ComparableExtensions](Pact-Core-Extensions-ComparableExtensions 'Pact.Core.Extensions.ComparableExtensions')
+- [ConfigurationBuilderExtensions](Pact-Core-Extensions-ConfigurationBuilderExtensions 'Pact.Core.Extensions.ConfigurationBuilderExtensions')
 - [DateExtensions](Pact-Core-Extensions-DateExtensions 'Pact.Core.Extensions.DateExtensions')
 - [EnumExtensions](Pact-Core-Extensions-EnumExtensions 'Pact.Core.Extensions.EnumExtensions')
 - [GenericExtensions](Pact-Core-Extensions-GenericExtensions 'Pact.Core.Extensions.GenericExtensions')
