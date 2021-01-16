@@ -10,3 +10,8 @@ Pact.Sms.ISmsSender
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; TwilioSmsSender  
 
 Implements [ISmsSender](Pact-Sms-ISmsSender 'Pact.Sms.ISmsSender')  
+### Properties
+- [SupportsVoice](Pact-Sms-TwilioSmsSender-SupportsVoice 'Pact.Sms.TwilioSmsSender.SupportsVoice')
+### Methods
+- [SendSmsAsync(string, string)](Pact-Sms-TwilioSmsSender-SendSmsAsync(string-string) 'Pact.Sms.TwilioSmsSender.SendSmsAsync(string, string)')
+- [SendVoiceAsync(string, string)](Pact-Sms-TwilioSmsSender-SendVoiceAsync(string-string) 'Pact.Sms.TwilioSmsSender.SendVoiceAsync(string, string)')

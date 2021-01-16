@@ -9,4 +9,15 @@ Pact.Web.Interfaces.IModel
 ```
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Microsoft.AspNetCore.Mvc.RazorPages.PageModel](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.AspNetCore.Mvc.RazorPages.PageModel 'Microsoft.AspNetCore.Mvc.RazorPages.PageModel') &#129106; PageModelBase  
 
-Implements [Pact.Web.Interfaces.IModel](https://docs.microsoft.com/en-us/dotnet/api/Pact.Web.Interfaces.IModel 'Pact.Web.Interfaces.IModel')  
+Implements [IModel](Pact-Web-Interfaces-IModel 'Pact.Web.Interfaces.IModel')  
+### Properties
+- [Error](Pact-Web-Models-PageModelBase-Error 'Pact.Web.Models.PageModelBase.Error')
+- [Info](Pact-Web-Models-PageModelBase-Info 'Pact.Web.Models.PageModelBase.Info')
+- [Logger](Pact-Web-Models-PageModelBase-Logger 'Pact.Web.Models.PageModelBase.Logger')
+- [Success](Pact-Web-Models-PageModelBase-Success 'Pact.Web.Models.PageModelBase.Success')
+- [Title](Pact-Web-Models-PageModelBase-Title 'Pact.Web.Models.PageModelBase.Title')
+- [Warning](Pact-Web-Models-PageModelBase-Warning 'Pact.Web.Models.PageModelBase.Warning')
+- [Xsrf](Pact-Web-Models-PageModelBase-Xsrf 'Pact.Web.Models.PageModelBase.Xsrf')
+### Methods
+- [Forbid(string)](Pact-Web-Models-PageModelBase-Forbid(string) 'Pact.Web.Models.PageModelBase.Forbid(string)')
+- [GetAntiXsrfRequestToken(Microsoft.AspNetCore.Http.HttpContext)](Pact-Web-Models-PageModelBase-GetAntiXsrfRequestToken(Microsoft-AspNetCore-Http-HttpContext) 'Pact.Web.Models.PageModelBase.GetAntiXsrfRequestToken(Microsoft.AspNetCore.Http.HttpContext)')

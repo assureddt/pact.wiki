@@ -12,3 +12,5 @@ Pact.Impersonation.IImpersonator
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; WindowsImpersonator  
 
 Implements [IImpersonator](Pact-Impersonation-IImpersonator 'Pact.Impersonation.IImpersonator')  
+### Methods
+- [ExecuteAction(Pact.Impersonation.ImpersonationSettings, System.Action)](Pact-Impersonation-WindowsImpersonator-ExecuteAction(Pact-Impersonation-ImpersonationSettings-System-Action) 'Pact.Impersonation.WindowsImpersonator.ExecuteAction(Pact.Impersonation.ImpersonationSettings, System.Action)')

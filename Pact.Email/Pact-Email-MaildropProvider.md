@@ -1,6 +1,7 @@
 #### [Pact.Email](Pact-Email-Index 'Pact.Email-Index')
 ### [Pact.Email](Pact-Email 'Pact.Email')
 ## MaildropProvider Class
+Optionally used by the EmailSender service to write email data to the file system  
 ```csharp
 public class MaildropProvider :
 Pact.Email.IMaildropProvider
