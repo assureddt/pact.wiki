@@ -14,5 +14,4 @@
 - [HttpRequestExtensions](Pact-Core-Extensions-HttpRequestExtensions 'Pact.Core.Extensions.HttpRequestExtensions')
 - [MemberInfoExtensions](Pact-Core-Extensions-MemberInfoExtensions 'Pact.Core.Extensions.MemberInfoExtensions')
 - [ObjectExtensions](Pact-Core-Extensions-ObjectExtensions 'Pact.Core.Extensions.ObjectExtensions')
-- [StopwatchExtensions](Pact-Core-Extensions-StopwatchExtensions 'Pact.Core.Extensions.StopwatchExtensions')
 - [StringExtensions](Pact-Core-Extensions-StringExtensions 'Pact.Core.Extensions.StringExtensions')
