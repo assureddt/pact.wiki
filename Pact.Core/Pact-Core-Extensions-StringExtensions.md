@@ -7,7 +7,7 @@ public static class StringExtensions
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; StringExtensions  
 ### Methods
 - [Ellipsis(string, int)](Pact-Core-Extensions-StringExtensions-Ellipsis(string-int) 'Pact.Core.Extensions.StringExtensions.Ellipsis(string, int)')
-- [FromJson&lt;T&gt;(string, bool)](Pact-Core-Extensions-StringExtensions-FromJson-T-(string-bool) 'Pact.Core.Extensions.StringExtensions.FromJson&lt;T&gt;(string, bool)')
+- [FromJson&lt;T&gt;(string, bool, bool, bool)](Pact-Core-Extensions-StringExtensions-FromJson-T-(string-bool-bool-bool) 'Pact.Core.Extensions.StringExtensions.FromJson&lt;T&gt;(string, bool, bool, bool)')
 - [GetEmailAddresses(string)](Pact-Core-Extensions-StringExtensions-GetEmailAddresses(string) 'Pact.Core.Extensions.StringExtensions.GetEmailAddresses(string)')
 - [GetLines(string, int, int)](Pact-Core-Extensions-StringExtensions-GetLines(string-int-int) 'Pact.Core.Extensions.StringExtensions.GetLines(string, int, int)')
 - [IsBasicUppercaseLetter(char)](Pact-Core-Extensions-StringExtensions-IsBasicUppercaseLetter(char) 'Pact.Core.Extensions.StringExtensions.IsBasicUppercaseLetter(char)')
