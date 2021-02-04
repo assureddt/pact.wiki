@@ -15,5 +15,6 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 - [Masked(string, char, int, int, bool)](Pact-Core-Extensions-StringExtensions-Masked(string-char-int-int-bool) 'Pact.Core.Extensions.StringExtensions.Masked(string, char, int, int, bool)')
 - [Masked(string, int, bool)](Pact-Core-Extensions-StringExtensions-Masked(string-int-bool) 'Pact.Core.Extensions.StringExtensions.Masked(string, int, bool)')
 - [Masked(string, int, int, bool)](Pact-Core-Extensions-StringExtensions-Masked(string-int-int-bool) 'Pact.Core.Extensions.StringExtensions.Masked(string, int, int, bool)')
+- [ParseIntegerArray(string)](Pact-Core-Extensions-StringExtensions-ParseIntegerArray(string) 'Pact.Core.Extensions.StringExtensions.ParseIntegerArray(string)')
 - [StripNonAlphaNumeric(string, string)](Pact-Core-Extensions-StringExtensions-StripNonAlphaNumeric(string-string) 'Pact.Core.Extensions.StringExtensions.StripNonAlphaNumeric(string, string)')
 - [ToNullable&lt;T&gt;(string)](Pact-Core-Extensions-StringExtensions-ToNullable-T-(string) 'Pact.Core.Extensions.StringExtensions.ToNullable&lt;T&gt;(string)')
