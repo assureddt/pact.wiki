@@ -1,0 +1,10 @@
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
+### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions')
+## ApplicationBuilderExtensions Class
+```csharp
+public static class ApplicationBuilderExtensions
+```
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; ApplicationBuilderExtensions  
+### Methods
+- [UseStaticFilesWithMaxAge(Microsoft.AspNetCore.Builder.IApplicationBuilder, int)](Pact-Web-Extensions-ApplicationBuilderExtensions-UseStaticFilesWithMaxAge(Microsoft-AspNetCore-Builder-IApplicationBuilder-int) 'Pact.Web.Extensions.ApplicationBuilderExtensions.UseStaticFilesWithMaxAge(Microsoft.AspNetCore.Builder.IApplicationBuilder, int)')
+- [UseStaticFilesWithMaxAge(Microsoft.AspNetCore.Builder.IApplicationBuilder, System.TimeSpan)](Pact-Web-Extensions-ApplicationBuilderExtensions-UseStaticFilesWithMaxAge(Microsoft-AspNetCore-Builder-IApplicationBuilder-System-TimeSpan) 'Pact.Web.Extensions.ApplicationBuilderExtensions.UseStaticFilesWithMaxAge(Microsoft.AspNetCore.Builder.IApplicationBuilder, System.TimeSpan)')

@@ -8,6 +8,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Methods
 - [AddDefaultCsp(Microsoft.AspNetCore.Builder.CspBuilder, string)](Pact-Web-Extensions-SecurityHeaderExtensions-AddDefaultCsp(Microsoft-AspNetCore-Builder-CspBuilder-string) 'Pact.Web.Extensions.SecurityHeaderExtensions.AddDefaultCsp(Microsoft.AspNetCore.Builder.CspBuilder, string)')
 - [AddDefaultFeaturePolicy(Microsoft.AspNetCore.Builder.FeaturePolicyBuilder)](Pact-Web-Extensions-SecurityHeaderExtensions-AddDefaultFeaturePolicy(Microsoft-AspNetCore-Builder-FeaturePolicyBuilder) 'Pact.Web.Extensions.SecurityHeaderExtensions.AddDefaultFeaturePolicy(Microsoft.AspNetCore.Builder.FeaturePolicyBuilder)')
+- [AddXR(Microsoft.AspNetCore.Builder.FeaturePolicyBuilder)](Pact-Web-Extensions-SecurityHeaderExtensions-AddXR(Microsoft-AspNetCore-Builder-FeaturePolicyBuilder) 'Pact.Web.Extensions.SecurityHeaderExtensions.AddXR(Microsoft.AspNetCore.Builder.FeaturePolicyBuilder)')
 - [FromGoogleAnalytics&lt;T&gt;(T)](Pact-Web-Extensions-SecurityHeaderExtensions-FromGoogleAnalytics-T-(T) 'Pact.Web.Extensions.SecurityHeaderExtensions.FromGoogleAnalytics&lt;T&gt;(T)')
 - [FromGoogleFonts&lt;T&gt;(T)](Pact-Web-Extensions-SecurityHeaderExtensions-FromGoogleFonts-T-(T) 'Pact.Web.Extensions.SecurityHeaderExtensions.FromGoogleFonts&lt;T&gt;(T)')
 - [FromGoogleRecaptcha&lt;T&gt;(T)](Pact-Web-Extensions-SecurityHeaderExtensions-FromGoogleRecaptcha-T-(T) 'Pact.Web.Extensions.SecurityHeaderExtensions.FromGoogleRecaptcha&lt;T&gt;(T)')

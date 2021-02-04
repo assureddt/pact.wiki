@@ -1,6 +1,7 @@
 #### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ## Pact.Web.Extensions Namespace
 ### Classes
+- [ApplicationBuilderExtensions](Pact-Web-Extensions-ApplicationBuilderExtensions 'Pact.Web.Extensions.ApplicationBuilderExtensions')
 - [ControllerExtensions](Pact-Web-Extensions-ControllerExtensions 'Pact.Web.Extensions.ControllerExtensions')
 - [HtmlHelperExtensions](Pact-Web-Extensions-HtmlHelperExtensions 'Pact.Web.Extensions.HtmlHelperExtensions')
 - [SecurityHeaderExtensions](Pact-Web-Extensions-SecurityHeaderExtensions 'Pact.Web.Extensions.SecurityHeaderExtensions')
