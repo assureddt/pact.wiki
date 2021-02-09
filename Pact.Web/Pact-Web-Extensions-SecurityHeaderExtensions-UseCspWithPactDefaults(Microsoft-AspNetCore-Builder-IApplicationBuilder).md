@@ -5,6 +5,7 @@ Adds CSP with:
 * Restrictive Feature Policy  
 * Allowed Google services (Analytics, Fonts, Recaptcha)  
 * No reporting  
+* Script Nonces  
 * Everything else sensibly restrictive  
 Should be good for most simple-but-secure sites  
 ```csharp
