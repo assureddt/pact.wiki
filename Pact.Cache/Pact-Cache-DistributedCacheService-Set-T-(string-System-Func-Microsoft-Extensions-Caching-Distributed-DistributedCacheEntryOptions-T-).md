@@ -1,7 +1,7 @@
 #### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[DistributedCacheService](Pact-Cache-DistributedCacheService 'Pact.Cache.DistributedCacheService')
 ## DistributedCacheService.Set&lt;T&gt;(string, System.Func&lt;Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions,T&gt;) Method
-Convert an object to a json string and store it against the specified key  
+Convert a reference type to a json string and store it against the specified key  
 ```csharp
 public T Set<T>(string key, System.Func<Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions,T> factory)
     where T : class;
@@ -23,3 +23,5 @@ public T Set<T>(string key, System.Func<Microsoft.Extensions.Caching.Distributed
 #### Returns
 [T](#Pact-Cache-DistributedCacheService-Set-T-(string-System-Func-Microsoft-Extensions-Caching-Distributed-DistributedCacheEntryOptions-T-)-T 'Pact.Cache.DistributedCacheService.Set&lt;T&gt;(string, System.Func&lt;Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions,T&gt;).T')  
   
+### Remarks
+Internally serializes to JSON  

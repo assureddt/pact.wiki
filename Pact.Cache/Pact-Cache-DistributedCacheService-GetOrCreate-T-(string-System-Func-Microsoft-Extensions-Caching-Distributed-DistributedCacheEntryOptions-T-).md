@@ -1,7 +1,7 @@
 #### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[DistributedCacheService](Pact-Cache-DistributedCacheService 'Pact.Cache.DistributedCacheService')
 ## DistributedCacheService.GetOrCreate&lt;T&gt;(string, System.Func&lt;Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions,T&gt;) Method
-Retrieves or creates an object in json format against the specified key  
+Retrieves or creates a reference type in json format against the specified key  
 ```csharp
 public T GetOrCreate<T>(string key, System.Func<Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions,T> factory)
     where T : class;
@@ -23,3 +23,5 @@ public T GetOrCreate<T>(string key, System.Func<Microsoft.Extensions.Caching.Dis
 #### Returns
 [T](#Pact-Cache-DistributedCacheService-GetOrCreate-T-(string-System-Func-Microsoft-Extensions-Caching-Distributed-DistributedCacheEntryOptions-T-)-T 'Pact.Cache.DistributedCacheService.GetOrCreate&lt;T&gt;(string, System.Func&lt;Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions,T&gt;).T')  
   
+### Remarks
+Internally (de)serializes (from)/to JSON  

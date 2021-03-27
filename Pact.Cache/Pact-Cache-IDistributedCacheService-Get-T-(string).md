@@ -1,7 +1,7 @@
 #### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[IDistributedCacheService](Pact-Cache-IDistributedCacheService 'Pact.Cache.IDistributedCacheService')
 ## IDistributedCacheService.Get&lt;T&gt;(string) Method
-Get the value of a specified key and convert it to an object  
+Get the value of a specified key and convert it to a reference type  
 ```csharp
 T Get<T>(string key)
     where T : class;
@@ -19,3 +19,5 @@ T Get<T>(string key)
 #### Returns
 [T](#Pact-Cache-IDistributedCacheService-Get-T-(string)-T 'Pact.Cache.IDistributedCacheService.Get&lt;T&gt;(string).T')  
   
+### Remarks
+Internally deserializes from JSON  

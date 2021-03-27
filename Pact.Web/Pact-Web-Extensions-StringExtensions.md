@@ -8,4 +8,4 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Methods
 - [ForJs(Microsoft.AspNetCore.Mvc.Rendering.IHtmlHelper, Microsoft.AspNetCore.Html.HtmlString)](Pact-Web-Extensions-StringExtensions-ForJs(Microsoft-AspNetCore-Mvc-Rendering-IHtmlHelper-Microsoft-AspNetCore-Html-HtmlString) 'Pact.Web.Extensions.StringExtensions.ForJs(Microsoft.AspNetCore.Mvc.Rendering.IHtmlHelper, Microsoft.AspNetCore.Html.HtmlString)')
 - [ForJs(Microsoft.AspNetCore.Mvc.Rendering.IHtmlHelper, string)](Pact-Web-Extensions-StringExtensions-ForJs(Microsoft-AspNetCore-Mvc-Rendering-IHtmlHelper-string) 'Pact.Web.Extensions.StringExtensions.ForJs(Microsoft.AspNetCore.Mvc.Rendering.IHtmlHelper, string)')
-- [MakeSafeAttachmentHeader(string, char)](Pact-Web-Extensions-StringExtensions-MakeSafeAttachmentHeader(string-char) 'Pact.Web.Extensions.StringExtensions.MakeSafeAttachmentHeader(string, char)')
+- [MakeSafeAttachmentHeader(string)](Pact-Web-Extensions-StringExtensions-MakeSafeAttachmentHeader(string) 'Pact.Web.Extensions.StringExtensions.MakeSafeAttachmentHeader(string)')
