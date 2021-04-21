@@ -4,7 +4,7 @@
 Extends method which allow to sort by string field name.  
 Allow to use a relative object definition for sorting (ex:LinkedObject.FieldsName1)  
 ```csharp
-public static System.Collections.Generic.IEnumerable<T> OrderBy<T>(this System.Collections.Generic.IEnumerable<T> source, string sortExpression)
+public static System.Linq.IOrderedEnumerable<T> OrderBy<T>(this System.Collections.Generic.IEnumerable<T> source, string sortExpression)
     where T : class;
 ```
 #### Type parameters
@@ -22,5 +22,5 @@ list of defined object
 string name of the field we want to sort by  
   
 #### Returns
-[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](#Pact-Core-Extensions-CollectionExtensions-OrderBy-T-(System-Collections-Generic-IEnumerable-T--string)-T 'Pact.Core.Extensions.CollectionExtensions.OrderBy&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;, string).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+[System.Linq.IOrderedEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Linq.IOrderedEnumerable-1 'System.Linq.IOrderedEnumerable`1')[T](#Pact-Core-Extensions-CollectionExtensions-OrderBy-T-(System-Collections-Generic-IEnumerable-T--string)-T 'Pact.Core.Extensions.CollectionExtensions.OrderBy&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;, string).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Linq.IOrderedEnumerable-1 'System.Linq.IOrderedEnumerable`1')  
 Query sorted by sortExpression  

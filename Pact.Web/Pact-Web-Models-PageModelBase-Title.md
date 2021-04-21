@@ -3,7 +3,7 @@
 ## PageModelBase.Title Property
 A page title for presentation  
 ```csharp
-public string Title { get; set; }
+public virtual string Title { get; set; }
 ```
 #### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  

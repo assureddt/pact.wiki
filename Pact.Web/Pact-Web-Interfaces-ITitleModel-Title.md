@@ -1,6 +1,6 @@
 #### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
-### [Pact.Web.Interfaces](Pact-Web-Interfaces 'Pact.Web.Interfaces').[IModel](Pact-Web-Interfaces-IModel 'Pact.Web.Interfaces.IModel')
-## IModel.Title Property
+### [Pact.Web.Interfaces](Pact-Web-Interfaces 'Pact.Web.Interfaces').[ITitleModel](Pact-Web-Interfaces-ITitleModel 'Pact.Web.Interfaces.ITitleModel')
+## ITitleModel.Title Property
 A page title for presentation  
 ```csharp
 string Title { get; }
