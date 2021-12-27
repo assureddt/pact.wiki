@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo')
 ## KendoResult&lt;T&gt; Class
 The result object from kendo server side actions  

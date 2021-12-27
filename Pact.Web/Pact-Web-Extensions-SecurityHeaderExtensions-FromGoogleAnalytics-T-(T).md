@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[SecurityHeaderExtensions](Pact-Web-Extensions-SecurityHeaderExtensions 'Pact.Web.Extensions.SecurityHeaderExtensions')
 ## SecurityHeaderExtensions.FromGoogleAnalytics&lt;T&gt;(T) Method
 Adds default CSP From urls for Google Analytics  

@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ')
 ## IMessageBusListener Interface
 Defines handler for listening to messages  

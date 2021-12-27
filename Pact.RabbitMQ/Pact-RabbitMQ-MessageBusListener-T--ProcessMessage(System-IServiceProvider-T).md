@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[MessageBusListener&lt;T&gt;](Pact-RabbitMQ-MessageBusListener-T- 'Pact.RabbitMQ.MessageBusListener&lt;T&gt;')
 ## MessageBusListener&lt;T&gt;.ProcessMessage(IServiceProvider, T) Method
 Message processing handler (non-RPC)  

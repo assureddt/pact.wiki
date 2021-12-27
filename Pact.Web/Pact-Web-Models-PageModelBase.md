@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Models](Pact-Web-Models 'Pact.Web.Models')
 ## PageModelBase Class
 Provides a few standard things  

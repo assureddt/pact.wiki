@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Converters](Pact-Web-Converters 'Pact.Web.Converters')
 ## IPNetworkConverter Class
 Provides a direct means of converting a string to an IPNetwork  

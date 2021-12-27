@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[DistributedCacheBase](Pact-Cache-DistributedCacheBase 'Pact.Cache.DistributedCacheBase')
 ## DistributedCacheBase.GetOrCreateValue&lt;T&gt;(string, Func&lt;DistributedCacheEntryOptions,T&gt;) Method
 Retrieves or creates a value type against the specified key  

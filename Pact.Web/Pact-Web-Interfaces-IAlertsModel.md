@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Interfaces](Pact-Web-Interfaces 'Pact.Web.Interfaces')
 ## IAlertsModel Interface
 Ease-of access interface on a page model for adding alert messages (in the 4 standard Bootstrap formats).  

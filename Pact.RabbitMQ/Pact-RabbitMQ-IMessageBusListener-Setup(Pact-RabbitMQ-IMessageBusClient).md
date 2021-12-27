@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[IMessageBusListener](Pact-RabbitMQ-IMessageBusListener 'Pact.RabbitMQ.IMessageBusListener')
 ## IMessageBusListener.Setup(IMessageBusClient) Method
 Set up the message bus listener  

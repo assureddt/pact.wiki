@@ -1,4 +1,4 @@
-#### [Pact.Core](index 'index')
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 
 | Namespaces | |
 | :--- | :--- |

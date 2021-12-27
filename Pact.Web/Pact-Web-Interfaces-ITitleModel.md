@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Interfaces](Pact-Web-Interfaces 'Pact.Web.Interfaces')
 ## ITitleModel Interface
 Formalizes the expectation that your page models will supply a title (to move away from the awkward ViewData["Title"] norm)  

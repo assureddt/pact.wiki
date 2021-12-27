@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[MessageBusSettings](Pact-RabbitMQ-MessageBusSettings 'Pact.RabbitMQ.MessageBusSettings')
 ## MessageBusSettings.ErrorExchange Property
 Error exchange to push failed messages too  

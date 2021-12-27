@@ -1,3 +1,4 @@
+#### [Pact.Email](Pact-Email-Index 'Pact.Email-Index')
 ### [Pact.Email](Pact-Email 'Pact.Email').[IMaildropProvider](Pact-Email-IMaildropProvider 'Pact.Email.IMaildropProvider')
 ## IMaildropProvider.GetStreamWriter() Method
 Prepare a stream for writing the email data  

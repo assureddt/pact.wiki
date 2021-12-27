@@ -1,3 +1,4 @@
+#### [Pact.Impersonation](Pact-Impersonation-Index 'Pact.Impersonation-Index')
 ### [Pact.Impersonation](Pact-Impersonation 'Pact.Impersonation')
 ## IImpersonator Interface
 Interface onto execution of an action in an impersonated context (typically file-system)  

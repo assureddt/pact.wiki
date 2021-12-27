@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[MessageBusRPCListener&lt;T1,T2&gt;](Pact-RabbitMQ-MessageBusRPCListener-T1-T2- 'Pact.RabbitMQ.MessageBusRPCListener&lt;T1,T2&gt;')
 ## MessageBusRPCListener&lt;T1,T2&gt;.ProcessMessage(IServiceProvider, T1) Method
 Message processing handler (RPC)  

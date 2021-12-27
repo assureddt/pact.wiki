@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[ServiceCollectionExtensions](Pact-Web-Extensions-ServiceCollectionExtensions 'Pact.Web.Extensions.ServiceCollectionExtensions')
 ## ServiceCollectionExtensions.GetConfigurationSection&lt;T&gt;(IServiceCollection, IConfiguration, string, IConfigurationSection) Method
 Retrieves a strongly-typed named section from the configuration, but also registers it with Configure internally.  

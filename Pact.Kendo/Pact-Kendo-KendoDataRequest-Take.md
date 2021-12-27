@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[KendoDataRequest](Pact-Kendo-KendoDataRequest 'Pact.Kendo.KendoDataRequest')
 ## KendoDataRequest.Take Property
 Number of items to take if pagination is turn on  

@@ -1,4 +1,4 @@
-#### [Pact.Core](index 'index')
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Helpers](Pact-Core-Helpers 'Pact.Core.Helpers').[StopwatchHelper](Pact-Core-Helpers-StopwatchHelper 'Pact.Core.Helpers.StopwatchHelper')
 ## StopwatchHelper.Time(Action) Method
 Helper to wrap an action in a stopwatch in order to time it  

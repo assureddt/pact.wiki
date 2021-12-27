@@ -1,4 +1,4 @@
-#### [Pact.Core](index 'index')
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Models](Pact-Core-Models 'Pact.Core.Models')
 ## IgnoreFilterAttribute Class
 Apply to property to say we are not going to filter on it.  

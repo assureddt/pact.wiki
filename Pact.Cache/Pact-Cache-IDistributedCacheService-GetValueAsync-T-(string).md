@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[IDistributedCacheService](Pact-Cache-IDistributedCacheService 'Pact.Cache.IDistributedCacheService')
 ## IDistributedCacheService.GetValueAsync&lt;T&gt;(string) Method
 Retrieves a value type against the specified key  

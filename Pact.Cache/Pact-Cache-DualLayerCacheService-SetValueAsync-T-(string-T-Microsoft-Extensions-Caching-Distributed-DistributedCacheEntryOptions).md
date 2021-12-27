@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[DualLayerCacheService](Pact-Cache-DualLayerCacheService 'Pact.Cache.DualLayerCacheService')
 ## DualLayerCacheService.SetValueAsync&lt;T&gt;(string, T, DistributedCacheEntryOptions) Method
 Store a value type against the specified key  

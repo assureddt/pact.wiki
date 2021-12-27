@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[DualLayerCacheService](Pact-Cache-DualLayerCacheService 'Pact.Cache.DualLayerCacheService')
 ## DualLayerCacheService.GetValue&lt;T&gt;(string) Method
 Get the value type of a specified key  

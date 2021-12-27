@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[ApplicationBuilderExtensions](Pact-Web-Extensions-ApplicationBuilderExtensions 'Pact.Web.Extensions.ApplicationBuilderExtensions')
 ## ApplicationBuilderExtensions.UseStaticFilesWithMaxAge(IApplicationBuilder, int) Method
 Convenience extension for Static Files with the Max Age Cache Control header set  

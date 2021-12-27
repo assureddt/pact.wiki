@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Models](Pact-Web-Models 'Pact.Web.Models').[PageModelBase](Pact-Web-Models-PageModelBase 'Pact.Web.Models.PageModelBase')
 ## PageModelBase.Forbid(string) Method
 Adds a simple Forbid response option to the default Razor Pages model  

@@ -1,3 +1,4 @@
+#### [Pact.Localization](Pact-Localization-Index 'Pact.Localization-Index')
 ### [Pact.Localization](Pact-Localization 'Pact.Localization').[ISupportedCulturesResolver](Pact-Localization-ISupportedCulturesResolver 'Pact.Localization.ISupportedCulturesResolver')
 ## ISupportedCulturesResolver.GetSupportedCulturesAsync(HttpContext) Method
 Determines the list of cultures available for selection for a context (likely based on the authenticated user)  

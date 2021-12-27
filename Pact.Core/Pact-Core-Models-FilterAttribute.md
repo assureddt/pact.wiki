@@ -1,4 +1,4 @@
-#### [Pact.Core](index 'index')
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Models](Pact-Core-Models 'Pact.Core.Models')
 ## FilterAttribute Class
 Apply to property to say we are going to filter on it.  

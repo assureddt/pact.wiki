@@ -1,4 +1,4 @@
-#### [Pact.Web.Vue.Grid](index 'index')
+#### [Pact.Web.Vue.Grid](Pact-Web-Vue-Grid-Index 'Pact.Web.Vue.Grid-Index')
 ### [Pact.Web.Vue.Grid.Models](Pact-Web-Vue-Grid-Models 'Pact.Web.Vue.Grid.Models')
 ## SelectItem Class
 This is the DTO of the front end format for selects and filters.  

@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[DualLayerCacheService](Pact-Cache-DualLayerCacheService 'Pact.Cache.DualLayerCacheService')
 ## DualLayerCacheService.Remove(string[]) Method
 Remove specified keys  

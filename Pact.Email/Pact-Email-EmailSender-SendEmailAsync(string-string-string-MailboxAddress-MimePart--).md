@@ -1,3 +1,4 @@
+#### [Pact.Email](Pact-Email-Index 'Pact.Email-Index')
 ### [Pact.Email](Pact-Email 'Pact.Email').[EmailSender](Pact-Email-EmailSender 'Pact.Email.EmailSender')
 ## EmailSender.SendEmailAsync(string, string, string, MailboxAddress, MimePart[]) Method
 Compile and send an email using whichever transport service has been registered (or just log if none)  

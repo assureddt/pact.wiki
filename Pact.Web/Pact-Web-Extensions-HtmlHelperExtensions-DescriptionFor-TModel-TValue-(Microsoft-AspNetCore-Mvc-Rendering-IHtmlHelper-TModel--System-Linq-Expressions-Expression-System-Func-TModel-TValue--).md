@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[HtmlHelperExtensions](Pact-Web-Extensions-HtmlHelperExtensions 'Pact.Web.Extensions.HtmlHelperExtensions')
 ## HtmlHelperExtensions.DescriptionFor&lt;TModel,TValue&gt;(IHtmlHelper&lt;TModel&gt;, Expression&lt;Func&lt;TModel,TValue&gt;&gt;) Method
 Similar to IdFor etc., just using display attribute for description  

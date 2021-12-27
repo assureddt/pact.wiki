@@ -1,3 +1,4 @@
+#### [Pact.Logging](Pact-Logging-Index 'Pact.Logging-Index')
 ### [Pact.Logging](Pact-Logging 'Pact.Logging').[LoggingExtensions](Pact-Logging-LoggingExtensions 'Pact.Logging.LoggingExtensions')
 ## LoggingExtensions.GetDifference(Dictionary&lt;string,object&gt;, Dictionary&lt;string,object&gt;) Method
 Retrieves a dictionary of all properties between the two dictionaries and, where values differ, introduces a prefixed key for the original value  

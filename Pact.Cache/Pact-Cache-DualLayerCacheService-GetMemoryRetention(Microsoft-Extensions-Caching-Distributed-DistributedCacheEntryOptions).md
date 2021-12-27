@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[DualLayerCacheService](Pact-Cache-DualLayerCacheService 'Pact.Cache.DualLayerCacheService')
 ## DualLayerCacheService.GetMemoryRetention(DistributedCacheEntryOptions) Method
 Ensures the in-memory retention is not beyond the provided distributed options  

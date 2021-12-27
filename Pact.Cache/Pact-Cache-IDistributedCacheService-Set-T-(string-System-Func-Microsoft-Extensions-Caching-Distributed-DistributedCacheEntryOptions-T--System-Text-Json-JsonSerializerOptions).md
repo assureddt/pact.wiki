@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[IDistributedCacheService](Pact-Cache-IDistributedCacheService 'Pact.Cache.IDistributedCacheService')
 ## IDistributedCacheService.Set&lt;T&gt;(string, Func&lt;DistributedCacheEntryOptions,T&gt;, JsonSerializerOptions) Method
 Convert a reference type to a json string and store it against the specified key  

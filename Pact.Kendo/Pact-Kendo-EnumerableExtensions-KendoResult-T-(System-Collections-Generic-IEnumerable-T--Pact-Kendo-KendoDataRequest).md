@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[EnumerableExtensions](Pact-Kendo-EnumerableExtensions 'Pact.Kendo.EnumerableExtensions')
 ## EnumerableExtensions.KendoResult&lt;T&gt;(IEnumerable&lt;T&gt;, KendoDataRequest) Method
 Formats data source into json result kendo ui expects  

@@ -1,4 +1,4 @@
-#### [Pact.Core](index 'index')
+#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
 ### [Pact.Core.Extensions](Pact-Core-Extensions 'Pact.Core.Extensions').[CollectionExtensions](Pact-Core-Extensions-CollectionExtensions 'Pact.Core.Extensions.CollectionExtensions')
 ## CollectionExtensions.NormalizeOrder&lt;T&gt;(ICollection&lt;T&gt;, Expression&lt;Func&lt;T,int&gt;&gt;, int) Method
 Normalizes a specified order property value on a collection to be 1-based  

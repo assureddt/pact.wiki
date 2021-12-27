@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache.Extensions](Pact-Cache-Extensions 'Pact.Cache.Extensions').[DistributedCacheExtensions](Pact-Cache-Extensions-DistributedCacheExtensions 'Pact.Cache.Extensions.DistributedCacheExtensions')
 ## DistributedCacheExtensions.AbsoluteExpirationOption(IDistributedCacheService, TimeSpan) Method
 Creates a DistributedCacheEntryOptions set to expire on a given timespan from now  

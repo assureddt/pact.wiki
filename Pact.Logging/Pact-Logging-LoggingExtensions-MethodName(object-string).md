@@ -1,3 +1,4 @@
+#### [Pact.Logging](Pact-Logging-Index 'Pact.Logging-Index')
 ### [Pact.Logging](Pact-Logging 'Pact.Logging').[LoggingExtensions](Pact-Logging-LoggingExtensions 'Pact.Logging.LoggingExtensions')
 ## LoggingExtensions.MethodName(object, string) Method
 Helper to get the basic calling method name  

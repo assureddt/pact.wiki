@@ -1,3 +1,4 @@
+#### [Pact.Logging](Pact-Logging-Index 'Pact.Logging-Index')
 ### [Pact.Logging](Pact-Logging 'Pact.Logging').[LoggingExtensions](Pact-Logging-LoggingExtensions 'Pact.Logging.LoggingExtensions')
 ## LoggingExtensions.EnrichFromContext(IDiagnosticContext, HttpContext) Method
 HttpContext log enrichments used in most cases   

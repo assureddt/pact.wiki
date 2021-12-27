@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[ControllerExtensions](Pact-Web-Extensions-ControllerExtensions 'Pact.Web.Extensions.ControllerExtensions')
 ## ControllerExtensions.FileContentError(Controller, Exception, ILogger) Method
 Returns a geenric content error  

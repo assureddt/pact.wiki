@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Interfaces](Pact-Web-Interfaces 'Pact.Web.Interfaces').[IAlertsModel](Pact-Web-Interfaces-IAlertsModel 'Pact.Web.Interfaces.IAlertsModel')
 ## IAlertsModel.Warning Property
 A warning message  

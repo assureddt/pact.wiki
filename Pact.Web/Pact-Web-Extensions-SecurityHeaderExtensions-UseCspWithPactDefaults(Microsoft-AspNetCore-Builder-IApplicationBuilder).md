@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[SecurityHeaderExtensions](Pact-Web-Extensions-SecurityHeaderExtensions 'Pact.Web.Extensions.SecurityHeaderExtensions')
 ## SecurityHeaderExtensions.UseCspWithPactDefaults(IApplicationBuilder) Method
 Adds CSP with:  

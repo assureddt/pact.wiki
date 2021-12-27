@@ -1,3 +1,4 @@
+#### [Pact.Logging](Pact-Logging-Index 'Pact.Logging-Index')
 ### [Pact.Logging](Pact-Logging 'Pact.Logging').[LoggingExtensions](Pact-Logging-LoggingExtensions 'Pact.Logging.LoggingExtensions')
 ## LoggingExtensions.WithPactDefaults(RequestLoggingOptions, string[]) Method
 Configures log enrichment with noise reduction for specified endpoints  

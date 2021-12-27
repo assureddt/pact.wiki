@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache](Pact-Cache 'Pact.Cache').[DistributedCacheService](Pact-Cache-DistributedCacheService 'Pact.Cache.DistributedCacheService')
 ## DistributedCacheService.GetAsync&lt;T&gt;(string, JsonSerializerOptions) Method
 Retrieves a reference type from json format against the specified key  

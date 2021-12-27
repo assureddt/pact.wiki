@@ -1,3 +1,4 @@
+#### [Pact.Email](Pact-Email-Index 'Pact.Email-Index')
 ### [Pact.Email](Pact-Email 'Pact.Email')
 ## IMaildropProvider Interface
 Optionally used by the EmailSender service to write email data to the file system   

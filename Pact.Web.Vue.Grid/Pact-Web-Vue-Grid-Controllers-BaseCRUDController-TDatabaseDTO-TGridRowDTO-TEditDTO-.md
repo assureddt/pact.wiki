@@ -1,4 +1,4 @@
-#### [Pact.Web.Vue.Grid](index 'index')
+#### [Pact.Web.Vue.Grid](Pact-Web-Vue-Grid-Index 'Pact.Web.Vue.Grid-Index')
 ### [Pact.Web.Vue.Grid.Controllers](Pact-Web-Vue-Grid-Controllers 'Pact.Web.Vue.Grid.Controllers')
 ## BaseCRUDController&lt;TDatabaseDTO,TGridRowDTO,TEditDTO&gt; Class
 Basic CRUD Controller Setup  

@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.TempDataService](Pact-Web-TempDataService 'Pact.Web.TempDataService').[TempDataService](Pact-Web-TempDataService-TempDataService 'Pact.Web.TempDataService.TempDataService')
 ## TempDataService.GetFromKeyToken&lt;T&gt;(string, string, JsonSerializerOptions) Method
 Gets a value cached from a token  

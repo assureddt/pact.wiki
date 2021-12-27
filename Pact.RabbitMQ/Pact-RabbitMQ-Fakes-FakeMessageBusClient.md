@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ.Fakes](Pact-RabbitMQ-Fakes 'Pact.RabbitMQ.Fakes')
 ## FakeMessageBusClient Class
 A fake client used in unit tests.  

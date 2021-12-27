@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[ServiceCollectionExtensions](Pact-RabbitMQ-ServiceCollectionExtensions 'Pact.RabbitMQ.ServiceCollectionExtensions')
 ## ServiceCollectionExtensions.AddMessageBusClient(IServiceCollection) Method
 Sets up message bus client with required dependencies  

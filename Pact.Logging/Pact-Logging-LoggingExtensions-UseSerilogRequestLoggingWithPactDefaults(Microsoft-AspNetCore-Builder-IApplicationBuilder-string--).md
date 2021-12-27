@@ -1,3 +1,4 @@
+#### [Pact.Logging](Pact-Logging-Index 'Pact.Logging-Index')
 ### [Pact.Logging](Pact-Logging 'Pact.Logging').[LoggingExtensions](Pact-Logging-LoggingExtensions 'Pact.Logging.LoggingExtensions')
 ## LoggingExtensions.UseSerilogRequestLoggingWithPactDefaults(IApplicationBuilder, string[]) Method
 Adds Serilog Request logging with some defaults and noise reduction for specified endpoints  

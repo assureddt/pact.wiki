@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[KendoDataRequestSort](Pact-Kendo-KendoDataRequestSort 'Pact.Kendo.KendoDataRequestSort')
 ## KendoDataRequestSort.Dir Property
 The direction to sort oun  

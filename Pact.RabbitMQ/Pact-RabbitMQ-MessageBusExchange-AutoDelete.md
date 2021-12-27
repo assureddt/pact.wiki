@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[MessageBusExchange](Pact-RabbitMQ-MessageBusExchange 'Pact.RabbitMQ.MessageBusExchange')
 ## MessageBusExchange.AutoDelete Property
 Exchange is removed when it no longer has connections  

@@ -1,3 +1,4 @@
+#### [Pact.Localization](Pact-Localization-Index 'Pact.Localization-Index')
 ### [Pact.Localization](Pact-Localization 'Pact.Localization').[DynamicLocalizationMiddleware](Pact-Localization-DynamicLocalizationMiddleware 'Pact.Localization.DynamicLocalizationMiddleware')
 ## DynamicLocalizationMiddleware.InvokeAsync(HttpContext) Method
 Invokes the logic of the middleware.  

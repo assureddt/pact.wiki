@@ -1,3 +1,4 @@
+#### [Pact.Localization](Pact-Localization-Index 'Pact.Localization-Index')
 ### [Pact.Localization](Pact-Localization 'Pact.Localization').[DynamicLocalizationMiddleware](Pact-Localization-DynamicLocalizationMiddleware 'Pact.Localization.DynamicLocalizationMiddleware')
 ## DynamicLocalizationMiddleware.DynamicLocalizationMiddleware(RequestDelegate, IOptions&lt;RequestLocalizationOptions&gt;) Constructor
 This implementation is derived from the built-in [Microsoft.AspNetCore.Localization.RequestLocalizationMiddleware](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.AspNetCore.Localization.RequestLocalizationMiddleware 'Microsoft.AspNetCore.Localization.RequestLocalizationMiddleware').  

@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[StringExtensions](Pact-Web-Extensions-StringExtensions 'Pact.Web.Extensions.StringExtensions')
 ## StringExtensions.MakeSafeAttachmentHeader(string) Method
 Prepares the content of the attachment header with safe escaping  

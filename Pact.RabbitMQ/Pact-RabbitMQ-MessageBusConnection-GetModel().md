@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[MessageBusConnection](Pact-RabbitMQ-MessageBusConnection 'Pact.RabbitMQ.MessageBusConnection')
 ## MessageBusConnection.GetModel() Method
 Gets the current channel to the server.  

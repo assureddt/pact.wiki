@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[MessageBusClient](Pact-RabbitMQ-MessageBusClient 'Pact.RabbitMQ.MessageBusClient')
 ## MessageBusClient.SendError(byte[], string) Method
 Sends errors to the defined error exchange  

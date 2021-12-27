@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](index 'index')
+#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[IMessageBusSender](Pact-RabbitMQ-IMessageBusSender 'Pact.RabbitMQ.IMessageBusSender')
 ## IMessageBusSender.Send(object, string, string) Method
 Sends a basic fire and forget message  

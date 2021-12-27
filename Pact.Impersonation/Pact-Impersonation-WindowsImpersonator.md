@@ -1,3 +1,4 @@
+#### [Pact.Impersonation](Pact-Impersonation-Index 'Pact.Impersonation-Index')
 ### [Pact.Impersonation](Pact-Impersonation 'Pact.Impersonation')
 ## WindowsImpersonator Class
 Windows-specific impersonation implementation  

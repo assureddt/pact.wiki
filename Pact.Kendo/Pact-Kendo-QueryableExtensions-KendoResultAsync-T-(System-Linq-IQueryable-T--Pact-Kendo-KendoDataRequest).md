@@ -1,3 +1,4 @@
+#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[QueryableExtensions](Pact-Kendo-QueryableExtensions 'Pact.Kendo.QueryableExtensions')
 ## QueryableExtensions.KendoResultAsync&lt;T&gt;(IQueryable&lt;T&gt;, KendoDataRequest) Method
 Kendo data source support for soft delete, text filtering and sorting  

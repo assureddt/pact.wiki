@@ -1,4 +1,4 @@
-#### [Pact.Cache](index 'index')
+#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
 ### [Pact.Cache.Extensions](Pact-Cache-Extensions 'Pact.Cache.Extensions')
 ## DistributedCacheExtensions Class
 ```csharp

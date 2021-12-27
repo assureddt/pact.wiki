@@ -1,3 +1,4 @@
+#### [Pact.Impersonation](Pact-Impersonation-Index 'Pact.Impersonation-Index')
 ### [Pact.Impersonation](Pact-Impersonation 'Pact.Impersonation').[WindowsImpersonator](Pact-Impersonation-WindowsImpersonator 'Pact.Impersonation.WindowsImpersonator')
 ## WindowsImpersonator.ExecuteAsync(ImpersonationSettings, Func&lt;Task&gt;) Method
 Executes the provided action within the impersonated context  

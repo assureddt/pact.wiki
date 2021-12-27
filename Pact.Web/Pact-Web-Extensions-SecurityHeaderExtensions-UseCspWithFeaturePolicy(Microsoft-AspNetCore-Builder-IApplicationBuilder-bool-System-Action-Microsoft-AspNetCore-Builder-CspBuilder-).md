@@ -1,4 +1,4 @@
-#### [Pact.Web](index 'index')
+#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
 ### [Pact.Web.Extensions](Pact-Web-Extensions 'Pact.Web.Extensions').[SecurityHeaderExtensions](Pact-Web-Extensions-SecurityHeaderExtensions 'Pact.Web.Extensions.SecurityHeaderExtensions')
 ## SecurityHeaderExtensions.UseCspWithFeaturePolicy(IApplicationBuilder, bool, Action&lt;CspBuilder&gt;) Method
 Adds default CSP with Restrictive Feature Policy but control over the specifics of CSP  

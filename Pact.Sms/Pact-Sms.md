@@ -1,3 +1,4 @@
+#### [Pact.Sms](Pact-Sms-Index 'Pact.Sms-Index')
 ## Pact.Sms Namespace
 
 | Classes | |
