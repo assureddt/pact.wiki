@@ -1,11 +1,14 @@
-#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
+#### [Pact.Web](index 'index')
 ### [Pact.Web.Interfaces](Pact-Web-Interfaces 'Pact.Web.Interfaces')
 ## ITitleModel Interface
 Formalizes the expectation that your page models will supply a title (to move away from the awkward ViewData["Title"] norm)  
 ```csharp
 public interface ITitleModel
 ```
+
 Derived  
 &#8627; [PageModelBase](Pact-Web-Models-PageModelBase 'Pact.Web.Models.PageModelBase')  
-### Properties
-- [Title](Pact-Web-Interfaces-ITitleModel-Title 'Pact.Web.Interfaces.ITitleModel.Title')
+
+| Properties | |
+| :--- | :--- |
+| [Title](Pact-Web-Interfaces-ITitleModel-Title 'Pact.Web.Interfaces.ITitleModel.Title') | A page title for presentation<br/> |

@@ -1,4 +1,4 @@
-#### [Pact.Web](Pact-Web-Index 'Pact.Web-Index')
+#### [Pact.Web](index 'index')
 ### [Pact.Web.Interfaces](Pact-Web-Interfaces 'Pact.Web.Interfaces').[ITitleModel](Pact-Web-Interfaces-ITitleModel 'Pact.Web.Interfaces.ITitleModel')
 ## ITitleModel.Title Property
 A page title for presentation  
@@ -6,4 +6,4 @@ A page title for presentation
 string Title { get; }
 ```
 #### Property Value
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')

@@ -1,4 +1,6 @@
-#### [Pact.Core](Pact-Core-Index 'Pact.Core-Index')
+#### [Pact.Core](index 'index')
 ## Pact.Core.Helpers Namespace
-### Classes
-- [StopwatchHelper](Pact-Core-Helpers-StopwatchHelper 'Pact.Core.Helpers.StopwatchHelper')
+
+| Classes | |
+| :--- | :--- |
+| [StopwatchHelper](Pact-Core-Helpers-StopwatchHelper 'Pact.Core.Helpers.StopwatchHelper') |  |

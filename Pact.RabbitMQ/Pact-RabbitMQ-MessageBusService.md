@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
+#### [Pact.RabbitMQ](index 'index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ')
 ## MessageBusService Class
 A hosted service which sets up IMessageBusListener instances which have been added to DI  
@@ -6,6 +6,7 @@ A hosted service which sets up IMessageBusListener instances which have been add
 public class MessageBusService :
 Microsoft.Extensions.Hosting.IHostedService
 ```
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; MessageBusService  
 
 Implements [Microsoft.Extensions.Hosting.IHostedService](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Extensions.Hosting.IHostedService 'Microsoft.Extensions.Hosting.IHostedService')  

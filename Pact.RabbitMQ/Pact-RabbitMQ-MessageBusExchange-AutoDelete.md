@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
+#### [Pact.RabbitMQ](index 'index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ').[MessageBusExchange](Pact-RabbitMQ-MessageBusExchange 'Pact.RabbitMQ.MessageBusExchange')
 ## MessageBusExchange.AutoDelete Property
 Exchange is removed when it no longer has connections  
@@ -6,4 +6,4 @@ Exchange is removed when it no longer has connections
 public bool AutoDelete { get; set; }
 ```
 #### Property Value
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')

@@ -1,4 +1,3 @@
-#### [Pact.Kendo](Pact-Kendo-Index 'Pact.Kendo-Index')
 ### [Pact.Kendo](Pact-Kendo 'Pact.Kendo').[KendoDataRequest](Pact-Kendo-KendoDataRequest 'Pact.Kendo.KendoDataRequest')
 ## KendoDataRequest.TextFilter Property
 If this has a value the data source should be filtered server side on this value  
@@ -6,4 +5,4 @@ If this has a value the data source should be filtered server side on this value
 public string TextFilter { get; set; }
 ```
 #### Property Value
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')

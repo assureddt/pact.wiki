@@ -1,4 +1,4 @@
-#### [Pact.RabbitMQ](Pact-RabbitMQ-Index 'Pact.RabbitMQ-Index')
+#### [Pact.RabbitMQ](index 'index')
 ### [Pact.RabbitMQ](Pact-RabbitMQ 'Pact.RabbitMQ')
 ## MessageBusClient Class
 A raw message bus client object.  
@@ -7,8 +7,11 @@ public class MessageBusClient :
 Pact.RabbitMQ.IMessageBusClient,
 System.IDisposable
 ```
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; MessageBusClient  
 
 Implements [IMessageBusClient](Pact-RabbitMQ-IMessageBusClient 'Pact.RabbitMQ.IMessageBusClient'), [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
-### Methods
-- [SendError(byte[], string)](Pact-RabbitMQ-MessageBusClient-SendError(byte---string) 'Pact.RabbitMQ.MessageBusClient.SendError(byte[], string)')
+
+| Methods | |
+| :--- | :--- |
+| [SendError(byte[], string)](Pact-RabbitMQ-MessageBusClient-SendError(byte---string) 'Pact.RabbitMQ.MessageBusClient.SendError(byte[], string)') | Sends errors to the defined error exchange<br/> |

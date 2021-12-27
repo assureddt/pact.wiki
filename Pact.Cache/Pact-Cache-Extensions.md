@@ -1,4 +1,7 @@
-#### [Pact.Cache](Pact-Cache-Index 'Pact.Cache-Index')
+#### [Pact.Cache](index 'index')
 ## Pact.Cache.Extensions Namespace
-### Classes
-- [DistributedCacheExtensions](Pact-Cache-Extensions-DistributedCacheExtensions 'Pact.Cache.Extensions.DistributedCacheExtensions')
+
+| Classes | |
+| :--- | :--- |
+| [DistributedCacheExtensions](Pact-Cache-Extensions-DistributedCacheExtensions 'Pact.Cache.Extensions.DistributedCacheExtensions') |  |
+| [LoggerExtensions](Pact-Cache-Extensions-LoggerExtensions 'Pact.Cache.Extensions.LoggerExtensions') | High-performance logging as cache is often a hot path<br/>https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/loggermessage?view=aspnetcore-6.0<br/> |
