@@ -1,0 +1,35 @@
+#### [Pact.Cache](Pact.Cache-Index.md 'Pact.Cache-Index')
+### [Pact.Cache](Pact.Cache.md 'Pact.Cache').[IDistributedCacheService](Pact.Cache.IDistributedCacheService.md 'Pact.Cache.IDistributedCacheService')
+
+## IDistributedCacheService.SetValue<T>(string, T, DistributedCacheEntryOptions) Method
+
+Store a value type against the specified key
+
+```csharp
+System.Nullable<T> SetValue<T>(string key, T value, Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions options)
+    where T : struct, System.ValueType, System.ValueType;
+```
+#### Type parameters
+
+<a name='Pact.Cache.IDistributedCacheService.SetValue_T_(string,T,Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).T'></a>
+
+`T`
+#### Parameters
+
+<a name='Pact.Cache.IDistributedCacheService.SetValue_T_(string,T,Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).key'></a>
+
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+
+<a name='Pact.Cache.IDistributedCacheService.SetValue_T_(string,T,Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).value'></a>
+
+`value` [T](Pact.Cache.IDistributedCacheService.SetValue_T_(string,T,Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).md#Pact.Cache.IDistributedCacheService.SetValue_T_(string,T,Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).T 'Pact.Cache.IDistributedCacheService.SetValue<T>(string, T, Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).T')
+
+<a name='Pact.Cache.IDistributedCacheService.SetValue_T_(string,T,Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).options'></a>
+
+`options` [Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions 'Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions')
+
+#### Returns
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[T](Pact.Cache.IDistributedCacheService.SetValue_T_(string,T,Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).md#Pact.Cache.IDistributedCacheService.SetValue_T_(string,T,Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).T 'Pact.Cache.IDistributedCacheService.SetValue<T>(string, T, Microsoft.Extensions.Caching.Distributed.DistributedCacheEntryOptions).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+
+### Remarks
+Does NOT internally serialize to JSON
